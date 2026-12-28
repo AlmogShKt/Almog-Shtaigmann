@@ -91,7 +91,7 @@
       items: () => [
         link(
           "Zero To Hero",
-          "Salaries, readiness check and referrals",
+          "Courses, referrals, salaries and an AI guide",
           "https://zerotohero.co.il/",
         ),
         link(
@@ -453,6 +453,15 @@
     bones(palm, 'stroke="#f5f4f0" stroke-width="3"') +
     joint(0);
 
+  new IntersectionObserver(
+    ([entry], observer) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("play");
+      observer.disconnect();
+    },
+    { threshold: 0.35 },
+  ).observe($(".zscreen"));
+
   /* ---------- Pointer: card light and the ghost's eyes ---------- */
 
   const ghost = $("#ghost");
@@ -471,8 +480,8 @@
           event.clientY - box.top - box.height * 0.35,
           event.clientX - box.left - box.width / 2,
         );
-        ghost.style.setProperty("--ex", `${Math.cos(angle) * 7}px`);
-        ghost.style.setProperty("--ey", `${Math.sin(angle) * 11}px`);
+        ghost.style.setProperty("--ex", `${Math.cos(angle) * 4}px`);
+        ghost.style.setProperty("--ey", `${Math.sin(angle) * 5}px`);
       }
     },
     { passive: true },

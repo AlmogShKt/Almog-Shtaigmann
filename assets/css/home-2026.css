@@ -797,37 +797,29 @@ h3 {
     transform: rotate(-26deg);
   }
 }
+/* Zero To Hero: a small copy of the product's own home screen */
 .zero {
-  background: #ffd23f;
-  border: 0;
-  color: #111a3a;
-  min-height: 400px;
-  padding: clamp(24px, 3.6vw, 46px);
-}
-.zero::before {
-  display: none;
-}
-.ztext {
-  position: relative;
-  z-index: 1;
-  width: min(540px, 56%);
-  display: flex;
-  flex-direction: column;
-  flex: 1;
+  --z-blue: #7fa6f9;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+  padding: clamp(22px, 3.4vw, 44px);
+  border-color: #2c3f68;
+  background: radial-gradient(90% 120% at 78% 45%, #1c2a47, #111 70%);
 }
 .card .zname {
-  color: #111a3a;
-  font-size: clamp(42px, 5.8vw, 80px);
-  line-height: 1;
-  letter-spacing: -0.05em;
-  font-weight: 600;
   margin: 0;
+  color: var(--ink);
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.045em;
 }
 .card .zsub {
-  color: #26304f;
-  font-size: 19px;
   margin-top: 18px;
-  line-height: 1.45;
+  color: #c9cdd4;
+  font-size: 18px;
 }
 .zl {
   display: flex;
@@ -839,68 +831,125 @@ h3 {
   display: flex;
   align-items: center;
   min-height: 48px;
-  padding: 0 19px;
-  border-radius: 15px;
-  background: #111a3a;
-  color: #fff;
+  padding: 0 18px;
+  border: 1px solid #2c3f68;
+  border-radius: 12px;
+  background: #16243f;
+  font-weight: 500;
   text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.zl a:hover,
+.zl a:first-child {
+  background: var(--z-blue);
+  color: #0b1220;
+}
+.card .zsoon {
+  margin-top: 18px;
+  font-size: 15px;
+}
+.zscreen {
+  position: relative;
+  padding-bottom: 34px;
+  font-family: "Rubik", sans-serif;
+}
+.zscreen .ztitle {
+  margin: 0 0 22px;
+  color: #f1f1f1;
+  font-size: clamp(28px, 3.5vw, 46px);
   font-weight: 500;
-  transition: transform 0.2s;
+  line-height: 1.2;
 }
-.zl a:hover {
-  transform: translateY(-3px);
+.ztitle span {
+  background: linear-gradient(270deg, #7fa6f9, #62c3ea);
+  background-clip: text;
+  color: transparent;
 }
-.zero .open {
-  color: #111a3a;
-  font-weight: 500;
-  margin-top: auto;
-  padding-top: 20px;
+.zchat {
+  display: grid;
+  gap: 7px;
+  padding: 14px;
+  border: 1px solid #2f4a80;
+  border-radius: 14px;
+  background: #16243f;
+  box-shadow:
+    0 0 0 6px rgba(47, 74, 128, 0.25),
+    0 30px 60px rgba(0, 0, 0, 0.45);
+  font-size: 15px;
 }
-.zero :focus-visible {
-  outline-color: #111a3a;
+/* Each line arrives in turn, once, when the card scrolls into view. */
+.zscreen.play .zchat > * {
+  animation: up 0.5s calc(var(--n) * 0.35s) both;
+}
+.zask {
+  justify-self: start;
+  margin-bottom: 4px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border-start-start-radius: 3px;
+  background: #345acf;
+  color: #fff;
+  font-size: 17px;
+}
+.zstep {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #aeb9cf;
+}
+.zstep svg {
+  width: 16px;
+  height: 16px;
+  color: var(--ok);
+}
+.zstep small {
+  padding: 2px 9px;
+  border-radius: 6px;
+  background: #24314a;
+  color: #dbe3f3;
+  font-size: 13px;
+}
+.zlesson {
+  padding: 9px 14px;
+  border-radius: 9px;
+  background: #24314a;
+  color: #f1f4fa;
+}
+.zlesson small {
+  display: block;
+  color: #aeb9cf;
+  font-size: 13px;
 }
 .ghost {
   position: absolute;
-  right: 11%;
-  bottom: -26px;
-  box-sizing: border-box;
-  width: min(27%, 270px);
-  height: 84%;
-  border-radius: 200px 200px 0 0;
-  background: linear-gradient(
-    128deg,
-    #d7bfe6 4%,
-    #86cbea 26%,
-    #4a8fe3 52%,
-    #2c3a4d 78%,
-    #1b1d33
-  );
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  justify-items: center;
-  align-content: start;
-  padding: 8% 4% 0;
-  transition: transform 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+  bottom: -14px;
+  left: -34px;
+  width: clamp(96px, 11vw, 142px);
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.5));
+  animation: float 4s ease-in-out infinite alternate;
 }
-.zero:hover .ghost {
-  transform: translateY(-10px);
+.ghost svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
 }
-.eye {
-  width: 62%;
-  aspect-ratio: 0.68;
-  border-radius: 50%;
-  background: #1a1a2e;
-  position: relative;
+.ghost .eyes {
+  transform: translate(var(--ex, 0), var(--ey, 0));
+}
+.ghost .eyes ellipse {
+  transform-box: fill-box;
+  transform-origin: center;
   animation: blink 5s infinite;
 }
-.eye b {
-  position: absolute;
-  width: 36%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: #fff;
-  left: calc(34% + var(--ex, 0px));
-  top: calc(26% + var(--ey, 0px));
+@keyframes float {
+  from {
+    transform: translateY(5px) rotate(6deg);
+  }
+  to {
+    transform: translateY(-7px) rotate(10deg);
+  }
 }
 @keyframes blink {
   0%,
@@ -911,18 +960,6 @@ h3 {
   97% {
     transform: scaleY(0.08);
   }
-}
-.ghost svg {
-  grid-column: 1/-1;
-  width: 52%;
-  margin-top: 9%;
-}
-.cf {
-  position: absolute;
-  width: 15px;
-  height: 10px;
-  border-radius: 3px;
-  background: var(--c);
 }
 /* experience */
 .jobs {
@@ -1106,6 +1143,16 @@ footer span {
   padding: 8px 0;
 }
 @media (max-width: 900px) {
+  .zero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ghost {
+    left: -4px;
+    bottom: -20px;
+  }
+  .zscreen {
+    padding-bottom: 74px;
+  }
   #menu {
     display: block;
   }
@@ -1142,25 +1189,6 @@ footer span {
   }
 }
 @media (max-width: 620px) {
-  .zero {
-    min-height: 620px;
-  }
-  .ztext {
-    width: 100%;
-    flex: none;
-  }
-  .ghost {
-    width: 46%;
-    height: 37%;
-    right: 27%;
-    padding: 14% 7% 0;
-  }
-  .cf {
-    display: none;
-  }
-  .zero .open {
-    margin-top: 0;
-  }
   .wrap {
     width: calc(100% - 32px);
   }
@@ -1311,6 +1339,13 @@ html.a11y-high-contrast body .bar,
 html.a11y-high-contrast body .bar nav,
 html.a11y-high-contrast body .session-popup__dialog {
   background: #000 !important;
+}
+html.a11y-high-contrast .zl a:first-child {
+  background: #000;
+}
+html.a11y-high-contrast .ztitle span {
+  background: none;
+  color: #fff;
 }
 html.a11y-high-contrast .glass {
   display: none;
