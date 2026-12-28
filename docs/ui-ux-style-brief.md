@@ -23,6 +23,13 @@ modern product system.
 - Surfaces: warm paper in light mode and layered forest-charcoal in dark mode.
 - Decoration is secondary to content hierarchy and evidence.
 
+### Homepage
+
+The homepage has its own dark, AI-product look in `assets/css/home-2026.css`
+and `assets/js/home-2026.js`, and does not load `site-2026.css` or follow the
+light/dark theme. Its answers are prepared text in `home-2026.js`, not a live
+model, and the page says so. The rest of this brief covers the other pages.
+
 ## Semantic color contract
 
 Components must use semantic variables from `assets/css/site-2026.css`. Feature

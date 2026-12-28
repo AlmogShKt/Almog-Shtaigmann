@@ -110,6 +110,12 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    // Do not interrupt someone who is typing; try again a little later.
+    if (document.activeElement?.matches("input, textarea")) {
+      window.setTimeout(showSessionPopup, 5000);
+      return;
+    }
+
     const previouslyFocused = document.activeElement;
     const overlay = document.createElement("div");
     overlay.className = "session-popup";

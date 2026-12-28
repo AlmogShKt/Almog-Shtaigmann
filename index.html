@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f0e7" />
+    <meta name="theme-color" content="#08090b" />
     <meta
       name="description"
       content="Almog Shtaigmann is a Software Engineer I on the Microsoft Fabric OneLake Catalog team, building production software, data-intensive systems, and AI-assisted engineering workflows."
@@ -30,7 +30,26 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>Almog Shtaigmann | Software Engineer I at Microsoft Fabric</title>
-    <link rel="stylesheet" href="assets/css/site-2026.css?v=20260724-1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Rubik:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/home-2026.css?v=20261228-1" />
+    <noscript
+      ><style>
+        .askbox,
+        .pick,
+        #jump,
+        #menu,
+        #copy,
+        #feed,
+        #throttle {
+          display: none;
+        }
+      </style></noscript
+    >
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -60,239 +79,600 @@
       gtag("js", new Date());
       gtag("config", "G-34DFKV9RWM");
     </script>
-      <script src="assets/js/theme-init.js?v=20260717-1"></script>
   </head>
-  <body class="site-2026">
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <header class="site-header">
-      <div class="site-container site-header__inner">
-        <a class="site-brand" href="./index.html" aria-label="Almog Shtaigmann home">
-          <span class="site-brand__mark" aria-hidden="true">AS</span>
-          <span class="site-brand__text">Almog Shtaigmann</span>
-        </a>
-
-        <button
-          class="site-menu-button"
-          type="button"
-          aria-label="Open navigation"
-          aria-controls="site-navigation"
-          aria-expanded="false"
-          data-site-menu-button
-        >
-          <span aria-hidden="true">Menu</span>
-        </button>
-
-        <nav
-          class="site-nav"
-          id="site-navigation"
-          aria-label="Primary navigation"
-          data-site-navigation
-        >
-          <a href="./index.html" aria-current="page">Home</a>
-          <a href="./pages/work-experience/index.html">Experience</a>
-          <a href="./pages/projects/index.html">Projects</a>
-          <a href="#teaching">Teaching</a>
-          <a class="site-nav__contact" href="mailto:a.shtaigmann@gmail.com">Contact</a>
-        </nav>
-      </div>
+  <body>
+    <a class="skip" href="#main-content">Skip to main content</a>
+    <header class="bar">
+      <a class="me" href="#main-content"
+        ><img
+          src="assets/images/almog-cutout.webp"
+          alt=""
+          width="32"
+          height="32"
+        />Almog Shtaigmann</a
+      >
+      <nav
+        id="site-navigation"
+        aria-label="Primary navigation"
+        data-site-navigation
+      >
+        <a href="#work">Work</a><a href="#projects">Projects</a
+        ><a href="#experience">Experience</a><a href="#teaching">Teaching</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <button id="jump" type="button">
+        <svg class="i" aria-hidden="true"><use href="#s-search" /></svg>Ask
+      </button>
+      <button
+        id="menu"
+        type="button"
+        aria-controls="site-navigation"
+        aria-expanded="false"
+        data-site-menu-button
+      >
+        Menu
+      </button>
     </header>
-
-    <main id="main-content">
-      <section class="site-hero">
-        <div class="site-container site-hero__grid">
-          <div>
-            <p class="eyebrow">Software Engineer I · Microsoft Fabric</p>
-            <h1>Building products people <em>understand</em> and trust.</h1>
-            <p class="site-hero__intro">
-              I’m <strong>Almog Shtaigmann</strong>, a software engineer on the
-              <strong>OneLake Catalog team</strong>. I build production
-              software across product interfaces, APIs, and data-intensive
-              workflows. I work with React, Angular, TypeScript, Python, SQL,
-              and spec-driven AI workflows to help engineering teams move with
-              clarity.
-            </p>
-            <div class="site-actions">
-              <a class="site-button site-button--primary" href="#selected-work">
-                Explore selected work <span aria-hidden="true">→</span>
-              </a>
-              <a class="site-button" href="./pages/work-experience/index.html">
-                View experience
-              </a>
-            </div>
-          </div>
-
-          <aside class="portrait-card" aria-label="About Almog">
-            <img
-              src="assets/images/my_photo.JPG"
-              alt="Almog Shtaigmann"
-              width="640"
-              height="480"
-            />
-            <p>Engineer by practice. <strong>Teacher by instinct.</strong></p>
-          </aside>
-        </div>
-      </section>
-
-      <section class="proof-band" aria-label="Professional experience and reach">
-        <div class="site-container proof-band__grid">
-          <p class="proof-band__label">Experience across</p>
-          <div class="proof-company">Microsoft</div>
-          <div class="proof-company">Shutterfly</div>
-          <div class="proof-company">Intel</div>
-          <p class="proof-impact">
-            <strong>100,000s</strong>
-            of people served by products I help build
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="s-up" viewBox="0 0 24 24">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </symbol>
+      <symbol id="s-right" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m12 5 7 7-7 7" />
+      </symbol>
+      <symbol id="s-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.3-4.3" />
+      </symbol>
+      <symbol id="s-copy" viewBox="0 0 24 24">
+        <rect width="14" height="14" x="8" y="8" rx="2" />
+        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+      </symbol>
+      <symbol id="s-check" viewBox="0 0 24 24">
+        <path d="M20 6 9 17l-5-5" />
+      </symbol>
+    </svg>
+    <main id="main-content" tabindex="-1">
+      <section id="top">
+        <canvas class="glass" aria-hidden="true"></canvas>
+        <div class="wrap hero">
+          <h1>Building products people understand and trust.</h1>
+          <p class="sub">
+            I’m Almog, a software engineer on the OneLake Catalog team at
+            Microsoft Fabric. Ask me something, or just scroll.
           </p>
-        </div>
-      </section>
-
-      <section class="site-section site-section--surface" id="selected-work">
-        <div class="site-container">
-          <div class="section-heading">
-            <p class="eyebrow">A focused path through the site</p>
-            <h2>Work, systems, and knowledge made useful.</h2>
-            <p>
-              Explore the professional work, engineering projects, and teaching
-              resources that best represent how I think and build.
-            </p>
-          </div>
-
-          <div class="feature-grid">
-            <a class="feature-card" href="./pages/work-experience/index.html">
-              <span class="feature-card__number">01 / EXPERIENCE</span>
-              <h3>Production engineering at scale</h3>
-              <p>
-                Microsoft Fabric, Shutterfly, and Intel—product systems,
-                distributed data workflows, mobile applications, APIs, and delivery.
-              </p>
-              <span class="feature-card__link">View experience →</span>
-            </a>
-
-            <a class="feature-card" href="./pages/projects/index.html">
-              <span class="feature-card__number">02 / PROJECTS</span>
-              <h3>Systems built through curiosity</h3>
-              <p>
-                Selected projects, experiments, architecture decisions, and the
-                practical lessons behind them.
-              </p>
-              <span class="feature-card__link">Explore projects →</span>
-            </a>
-
-            <a class="feature-card" href="#teaching">
-              <span class="feature-card__number">03 / TEACHING</span>
-              <h3>Engineering knowledge shared clearly</h3>
-              <p>
-                Learning paths and resources for C, databases, interviews, and
-                early-career software engineers.
-              </p>
-              <span class="feature-card__link">Browse teaching →</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="site-section">
-        <div class="site-container impact-grid">
-          <div>
-            <div class="section-heading">
-              <p class="eyebrow">Current engineering focus</p>
-              <h2>Product engineering across the stack.</h2>
+          <div class="askbox">
+            <form id="ask">
+              <label for="q" class="skip">Ask about Almog</label
+              ><input
+                id="q"
+                autocomplete="off"
+                placeholder="What do you work on at Microsoft?"
+              /><button id="send" aria-label="Ask">
+                <svg class="i" aria-hidden="true"><use href="#s-up" /></svg>
+              </button>
+            </form>
+            <div id="reply" aria-live="polite"></div>
+            <div class="chips" id="chips">
+              <button type="button">What do you do at Microsoft?</button
+              ><button type="button">Show me your projects</button
+              ><button type="button">How do you work with AI?</button
+              ><button type="button">I’m learning C</button
+              ><button type="button" lang="he" dir="rtl">
+                אני מחפש עבודה ראשונה
+              </button>
             </div>
-            <div class="impact-list">
-              <div class="impact-item">
-                <span>01</span>
-                <div>
-                  <h3>End-to-end product engineering</h3>
-                  <p>React, Angular, TypeScript, Python, APIs, SQL, accessible UI, and reliable state.</p>
-                </div>
-              </div>
-              <div class="impact-item">
-                <span>02</span>
-                <div>
-                  <h3>Data-intensive product workflows</h3>
-                  <p>Pagination, caching, retries, throttling, APIs, and large datasets.</p>
-                </div>
-              </div>
-              <div class="impact-item">
-                <span>03</span>
-                <div>
-                  <h3>Engineering quality</h3>
-                  <p>Playwright automation, accessibility, maintainable architecture, and review.</p>
-                </div>
-              </div>
-            </div>
+            <p id="note">Prepared answers from this site, not a live model.</p>
           </div>
-
-          <aside class="ai-note">
-            <p class="eyebrow">AI-assisted development</p>
-            <h3>Better specifications. Faster feedback. Human ownership.</h3>
-            <p>
-              I design and use agentic, spec-driven workflows for implementation,
-              refactoring, testing, debugging, documentation, and review—while
-              keeping architecture and production quality accountable to engineers.
-            </p>
-          </aside>
         </div>
       </section>
 
-      <section class="site-section site-section--surface" id="teaching">
-        <div class="site-container">
-          <div class="section-heading">
-            <p class="eyebrow">Teaching and community</p>
-            <h2>Detailed resources without the maze.</h2>
-            <p>
-              The existing guides remain at their current GitHub Pages URLs,
-              now organized into clearer entry points for English and Hebrew readers.
-            </p>
+      <section class="sec wrap" id="work">
+        <h2>The part of the product you only notice when it breaks.</h2>
+        <p class="intro">
+          I work on interfaces over very large datasets. Pagination, caching and
+          retries decide whether they feel instant or broken.
+        </p>
+        <div class="grid">
+          <div class="card w4">
+            <div class="row">
+              <div>
+                <h3>Try to break this one</h3>
+                <p>A small simulation of a catalog loading its pages.</p>
+              </div>
+              <button
+                type="button"
+                class="sw"
+                id="throttle"
+                aria-pressed="false"
+              >
+                <i></i>Throttle the API
+              </button>
+            </div>
+            <div id="flow">
+              <b id="n0">Interface</b><span><i></i></span><b id="n1">Cache</b
+              ><span><i></i></span><b id="n2">API</b>
+            </div>
+            <div id="log" aria-hidden="true"></div>
           </div>
+          <div class="card w2 photo">
+            <img
+              src="assets/images/almog-cutout.webp"
+              alt="Almog Shtaigmann, smiling with arms crossed"
+            />
+            <p>Engineer by practice.<br />Teacher by instinct.</p>
+          </div>
+          <div class="card w2 h">
+            <h3>Specification first, agents second</h3>
+            <p>I use agentic workflows and stay accountable for the result.</p>
+            <ul class="steps demo" id="steps">
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Write the spec
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Agent implements
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Playwright tests pass
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >A human reviews it
+              </li>
+            </ul>
+          </div>
+          <div class="card w2 h">
+            <p class="big" style="color: var(--ink); margin: 0">100,000s</p>
+            <p style="margin-top: 14px">
+              of people served by products I help build.
+            </p>
+            <div class="demo">
+              <h3>Microsoft, Shutterfly, Intel</h3>
+              <p>Three companies, from CI pipelines to Android to the web.</p>
+            </div>
+          </div>
+          <div class="card w2">
+            <h3>What I build with</h3>
+            <p>Product, data and automation.</p>
+            <div class="tags demo">
+              <i>React</i><i>Angular</i><i>TypeScript</i><i>Playwright</i
+              ><i>Python</i><i>SQL</i><i>KQL</i><i>RxJS</i><i>Azure</i
+              ><i>Kotlin</i>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <div class="feature-grid">
-            <a class="feature-card" href="./pages/c-lab/index.html">
-              <span class="feature-card__number">C · OPEN UNIVERSITY</span>
-              <h3>C Laboratory learning path</h3>
-              <p>Project guidance, development tools, course resources, and a grade-100 project.</p>
-              <span class="feature-card__link">Explore C Lab →</span>
-            </a>
-            <a class="feature-card" href="./pages/database-workshop/index.html" lang="he" dir="rtl">
-              <span class="feature-card__number">מסדי נתונים · האוניברסיטה הפתוחה</span>
+      <section class="sec wrap" id="projects">
+        <h2>Things I built because I was curious.</h2>
+        <div class="grid">
+          <div class="card w6 zero">
+            <div>
+              <p class="zname">Zero To Hero</p>
+              <p class="zsub">
+                The platform I built for people preparing for their first job in
+                tech. Courses, interview questions, referrals, student salaries,
+                and Hero, an AI guide that finds the right lesson.
+              </p>
+              <div class="zl">
+                <a href="https://zerotohero.co.il/salaries">Student salaries</a
+                ><a href="https://zerotohero.co.il/job-readiness"
+                  >Readiness check</a
+                ><a href="https://zerotohero.co.il/referrals">Job referrals</a>
+              </div>
+              <p class="zsoon">
+                These three are open now. The full site is
+                <a href="https://zerotohero.co.il/">launching soon</a>.
+              </p>
+            </div>
+            <div class="zscreen" lang="he" dir="rtl" aria-hidden="true">
+              <p class="ztitle">מתכוננים למשרה הראשונה <span>בהייטק</span></p>
+              <div class="zchat">
+                <div class="zask" style="--n: 0">איזה פרויקט אישי לעשות?</div>
+                <div class="zstep" style="--n: 1">
+                  <svg class="i"><use href="#s-check" /></svg>מזהים את
+                  הנושא<small>פרויקט אישי</small>
+                </div>
+                <div class="zstep" style="--n: 2">
+                  <svg class="i"><use href="#s-check" /></svg>מחפשים
+                  בסילבוס<small>15 שיעורים</small>
+                </div>
+                <div class="zstep" style="--n: 3">
+                  <svg class="i"><use href="#s-check" /></svg>בוחרים מאיפה
+                  להתחיל<small>3 שיעורים</small>
+                </div>
+                <div class="zlesson" style="--n: 5">
+                  שיקולים לבחירת פרויקט אישי - חלק א<small
+                    >Zero To Hero · פרויקט אישי</small
+                  >
+                </div>
+                <div class="zlesson" style="--n: 6">
+                  בחירת פרויקט אישי<small>Zero To Hero · פרויקט אישי</small>
+                </div>
+                <div class="zlesson" style="--n: 7">
+                  דוגמה לתכנון נכון - חלק ב<small
+                    >Zero To Hero · פרויקט אישי</small
+                  >
+                </div>
+              </div>
+              <div class="ghost" id="ghost">
+                <svg viewBox="0 0 100 124">
+                  <defs>
+                    <linearGradient
+                      id="ghost-skin"
+                      x1="0"
+                      y1="0.05"
+                      x2="1"
+                      y2="0.95"
+                    >
+                      <stop offset="0.08" stop-color="#d3bfe0" />
+                      <stop offset="0.24" stop-color="#93cae8" />
+                      <stop offset="0.5" stop-color="#5b8ce0" />
+                      <stop offset="0.74" stop-color="#2f3e50" />
+                      <stop offset="0.95" stop-color="#1e1c33" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M0 50a50 50 0 0 1 100 0v56a17 17 0 0 1-31 9q-6-7-14 0a17 17 0 0 1-22 0q-8-7-14 0a11 11 0 0 1-19-9z"
+                    fill="url(#ghost-skin)"
+                  />
+                  <g class="eyes" fill="#1a1a2e">
+                    <ellipse cx="42" cy="50" rx="9" ry="14" />
+                    <ellipse cx="72" cy="50" rx="9" ry="14" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="card w4">
+            <h3>Text analysis platform</h3>
+            <p>
+              Search whole texts by lemma, phrase and grammar. Angular, Flask,
+              PostgreSQL and spaCy.
+            </p>
+            <div class="demo">
+              <div class="toks" id="toks">
+                <span data-pos="Pronoun">She</span>
+                <span data-pos="Adverb">quietly</span>
+                <span data-pos="Verb">opened</span>
+                <span data-pos="Other">the</span>
+                <span data-pos="Adjective">old</span>
+                <span data-pos="Noun">book</span>
+                <span data-pos="Other">and</span>
+                <span data-pos="Verb">read</span>
+                <span data-pos="Other">every</span>
+                <span data-pos="Adjective">small</span>
+                <span data-pos="Noun">note</span>
+                <span data-pos="Adverb">twice</span>
+              </div>
+              <div
+                class="pick"
+                id="pick"
+                role="group"
+                aria-label="Highlight a part of speech"
+              >
+                <button type="button" data-pos="Verb" aria-pressed="false">
+                  Verbs</button
+                ><button type="button" data-pos="Noun" aria-pressed="false">
+                  Nouns</button
+                ><button
+                  type="button"
+                  data-pos="Adjective"
+                  aria-pressed="false"
+                >
+                  Adjectives</button
+                ><button type="button" data-pos="Adverb" aria-pressed="false">
+                  Adverbs
+                </button>
+              </div>
+              <a class="open" href="./pages/projects/index.html"
+                >See the project<svg class="i" aria-hidden="true">
+                  <use href="#s-right" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="card w2">
+            <h3>Automated GitHub access</h3>
+            <p>
+              Request a repository and a serverless function does the rest.
+              TypeScript, Azure Functions, Octokit.
+            </p>
+            <ul class="steps demo" id="gh">
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Request received
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >No duplicate invite found
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Collaborator invited
+              </li>
+              <li>
+                <em
+                  ><svg class="i" aria-hidden="true">
+                    <use href="#s-check" /></svg></em
+                >Saved to the audit trail
+              </li>
+            </ul>
+            <a class="open" href="./pages/projects/index.html"
+              >See the project<svg class="i" aria-hidden="true">
+                <use href="#s-right" /></svg
+            ></a>
+          </div>
+          <div class="card w2 h" id="dog">
+            <div class="fig">
+              <svg viewBox="0 0 240 170" aria-hidden="true">
+                <g fill="#d9a066">
+                  <path
+                    class="tail"
+                    d="M66 132q-34-4-36-40q-1-9 7-8q6 1 7 9q3 20 27 25z"
+                  />
+                  <path d="M58 158q-4-58 34-66h30l12 66z" />
+                  <rect x="112" y="98" width="19" height="60" rx="9" />
+                  <circle cx="124" cy="66" r="34" />
+                  <path d="M128 56h36q13 2 12 15q-1 14-17 15h-32z" />
+                </g>
+                <path
+                  d="M100 42q-23 5-21 38q2 17 14 14q13-4 16-42z"
+                  fill="#8a5430"
+                />
+                <circle cx="171" cy="66" r="7" fill="#14161a" />
+                <circle cx="136" cy="56" r="4.5" fill="#14161a" />
+                <path
+                  d="M96 92q20 14 44 4"
+                  stroke="#7fb2ff"
+                  stroke-width="7"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <g fill="#8a5430" id="kibs"></g>
+                <path d="M158 128h70l9 30h-88z" fill="#ffab7d" />
+              </svg>
+            </div>
+            <h3>Dog feeder</h3>
+            <p>ESP32, a servo and a schedule. C and C++.</p>
+            <div class="row" style="align-items: center">
+              <button
+                type="button"
+                class="btn"
+                id="feed"
+                style="margin-top: 14px"
+              >
+                Feed the dog</button
+              ><a
+                class="open"
+                href="https://github.com/DogFeederDevelopers/Dog-Feeder"
+                >Code<svg class="i" aria-hidden="true">
+                  <use href="#s-right" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="card w2 h">
+            <div class="fig">
+              <svg viewBox="0 0 240 210" id="handsvg" aria-hidden="true"></svg>
+            </div>
+            <h3>Hands detection</h3>
+            <p>
+              Reads gestures from 21 points on the hand. OpenCV and MediaPipe.
+            </p>
+            <a class="open" href="https://github.com/AlmogShKt/HandDetection"
+              >Code<svg class="i" aria-hidden="true">
+                <use href="#s-right" /></svg
+            ></a>
+          </div>
+          <div class="card w2">
+            <div class="fig">
+              <svg viewBox="0 0 240 180" aria-hidden="true">
+                <circle cx="88" cy="62" r="32" fill="#ffab7d" />
+                <path
+                  d="M72 116a29 29 0 0 1 3-58a43 43 0 0 1 80-6a33 33 0 0 1 12 64z"
+                  transform="translate(10 6)"
+                  fill="#e9eef6"
+                />
+                <g
+                  stroke="#7fb2ff"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                  id="rain"
+                ></g>
+              </svg>
+            </div>
+            <h3>IMS weather API</h3>
+            <p>The Israeli forecast, in a terminal. Python.</p>
+            <a class="open" href="https://github.com/AlmogShKt/IMSWeatherApi"
+              >Code<svg class="i" aria-hidden="true">
+                <use href="#s-right" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec wrap" id="experience">
+        <h2>Four roles, from pipelines to product.</h2>
+        <div class="jobs" id="jobs">
+          <i></i>
+          <article>
+            <div>
+              <h3>Microsoft Fabric, OneLake Catalog</h3>
+              <p class="when">Feb 2026 to now</p>
+            </div>
+            <div>
+              <p>
+                Software Engineer I. I build production software across product
+                interfaces, APIs and data workflows, and use spec-driven AI
+                workflows from implementation to review.
+              </p>
+              <div class="tags">
+                <i>React</i><i>Angular</i><i>TypeScript</i><i>Signals</i
+                ><i>SQL</i>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h3>Microsoft Fabric</h3>
+              <p class="when">Dec 2024 to Feb 2026</p>
+            </div>
+            <div>
+              <p>
+                Engineering intern. Pagination, caching, retry with backoff and
+                throttling mitigation for large metadata, plus ownership of
+                Playwright end-to-end tests.
+              </p>
+              <div class="tags">
+                <i>Angular</i><i>RxJS</i><i>Playwright</i><i>KQL</i>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h3>Shutterfly</h3>
+              <p class="when">2023 to 2024</p>
+            </div>
+            <div>
+              <p>
+                Android intern. Core product features, faster image-heavy
+                screens and offline-first storage.
+              </p>
+              <div class="tags">
+                <i>Kotlin</i><i>Jetpack Compose</i><i>Coroutines</i><i>Room</i>
+              </div>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h3>Intel</h3>
+              <p class="when">2022 to 2023</p>
+            </div>
+            <div>
+              <p>
+                DevOps and software student. Python microservices and CI/CD used
+                by several engineering units.
+              </p>
+              <div class="tags">
+                <i>Python</i><i>Flask</i><i>GitHub Actions</i><i>Azure</i>
+              </div>
+            </div>
+          </article>
+        </div>
+        <a
+          class="open"
+          href="./pages/work-experience/index.html"
+          style="margin-inline-start: 44px"
+          >Read the full experience<svg class="i" aria-hidden="true">
+            <use href="#s-right" /></svg
+        ></a>
+      </section>
+
+      <section class="sec wrap teach" id="teaching">
+        <h2>I explain things until they make sense.</h2>
+        <p class="intro">
+          Guides for students and people looking for their first job.
+        </p>
+        <div class="grid">
+          <a class="card w2" href="./pages/c-lab/index.html">
+            <pre><b>int</b> *p = &amp;x;
+*p = <u>100</u>;
+<b>return</b> x;</pre>
+            <div class="demo">
+              <h3>C Laboratory</h3>
+              <p>
+                Open University project guidance, tools and a project that
+                scored 100.
+              </p>
+            </div></a
+          >
+          <a
+            class="card w2"
+            lang="he"
+            dir="rtl"
+            href="./pages/database-workshop/index.html"
+          >
+            <pre><b>SELECT</b> title
+<b>FROM</b> guides
+<b>WHERE</b> level = <u>'start'</u>;</pre>
+            <div class="demo">
               <h3>סדנת בסיסי נתונים</h3>
-              <p>מסלול מסודר הכולל SQL, תכנון מסד נתונים, פרויקט, ביצועים ומשאבים שימושיים.</p>
-              <span class="feature-card__link">לכל מדריכי הסדנה ←</span>
-            </a>
-            <a class="feature-card" href="https://zerotohero.co.il/salaries" lang="he" dir="rtl">
-              <span class="feature-card__number">קריירה · נתונים</span>
+              <p>SQL, תכנון מסד נתונים, פרויקט, ביצועים ומשאבים שימושיים.</p>
+            </div></a
+          >
+          <a
+            class="card w2"
+            lang="he"
+            dir="rtl"
+            href="https://zerotohero.co.il/salaries"
+            ><div class="lvl" dir="ltr" aria-hidden="true">
+              <i style="height: 28%"></i><i style="height: 42%"></i
+              ><i style="height: 57%"></i><i style="height: 76%"></i
+              ><i style="height: 100%"></i>
+            </div>
+            <div class="demo">
               <h3>שכר ותכנון קריירה</h3>
-              <p>כלים ותוכן פרקטי להבנת שוק העבודה ולבניית המסלול למשרה הראשונה.</p>
-              <span class="feature-card__link">לכלי השכר ←</span>
-            </a>
-          </div>
+              <p>
+                כמה סטודנטים מרוויחים לשעה בכל חברה, לפי דיווחים שלהם. עכשיו
+                באתר Zero To Hero.
+              </p>
+            </div></a
+          >
+          <a
+            class="card w6 guide"
+            lang="he"
+            dir="rtl"
+            href="./pages/Course/salaries/refund-guide/index.html"
+            ><div>
+              <h3>שירתתם במילואים?</h3>
+              <p>המדריך לקבלת החזר על הקורס Zero To Hero.</p>
+            </div>
+            <svg class="i" aria-hidden="true"><use href="#s-right" /></svg
+          ></a>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="site-container">
-        <div class="site-footer__grid">
-          <div>
-            <p class="eyebrow">Let’s connect</p>
-            <h2>Have an engineering problem worth making clearer?</h2>
-            <p>Open to thoughtful conversations, collaboration, and knowledge sharing.</p>
-          </div>
-          <a class="site-button" href="mailto:a.shtaigmann@gmail.com">Email me</a>
+    <section id="contact" aria-label="Contact">
+      <canvas class="glass" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h2>Have an engineering problem worth making clearer?</h2>
+        <div class="acts">
+          <a href="mailto:a.shtaigmann@gmail.com">a.shtaigmann@gmail.com</a
+          ><button type="button" id="copy">
+            <svg class="i" aria-hidden="true"><use href="#s-copy" /></svg
+            ><span>Copy address</span></button
+          ><a href="https://www.linkedin.com/in/almog-shtaigmann">LinkedIn</a
+          ><a href="https://github.com/almogshkt">GitHub</a>
         </div>
-        <nav class="site-footer__links" aria-label="Social links">
-          <a href="mailto:a.shtaigmann@gmail.com">Email</a>
-          <a href="https://www.linkedin.com/in/almog-shtaigmann" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/almogshkt" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </nav>
-        <p class="site-footer__meta">
-          © <span data-current-year>2026</span> Almog Shtaigmann · Built for GitHub Pages
-        </p>
+        <footer>
+          <span>© <span data-current-year>2026</span> Almog Shtaigmann</span
+          ><a href="./pages/accessibility-statement/index.html"
+            >Accessibility</a
+          >
+        </footer>
       </div>
-    </footer>
+    </section>
 
-    <script src="assets/js/site-2026.js?v=20260724-1"></script>
+    <script src="assets/js/home-2026.js?v=20261228-1" defer></script>
+    <script src="assets/js/site-2026.js?v=20261228-1" defer></script>
     <script src="assets/js/accessibility.js" defer></script>
   </body>
 </html>
